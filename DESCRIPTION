@@ -1,6 +1,6 @@
 Package: boe
 Title: Download Data from the 'Bank of England' Statistical Database
-Version: 0.4.0
+Version: 0.4.1
 Authors@R: 
     person("Charles", "Coverdale", , "charlesfcoverdale@gmail.com",
            role = c("aut", "cre"))
@@ -13,7 +13,6 @@ Description: Provides functions to download and tidy statistical data
 License: MIT + file LICENSE
 Encoding: UTF-8
 Language: en-GB
-RoxygenNote: 7.3.3
 Imports: cli (>= 3.6.0), httr2 (>= 1.0.0), tools
 Suggests: testthat (>= 3.0.0), ggplot2, scales, readxl (>= 1.4.0),
         knitr, rmarkdown
@@ -24,9 +23,10 @@ URL: https://charlescoverdale.github.io/boe/,
 BugReports: https://github.com/charlescoverdale/boe/issues
 Depends: R (>= 4.1.0)
 LazyData: true
+Config/roxygen2/version: 8.1.0
 NeedsCompilation: no
-Packaged: 2026-08-02 09:25:03 UTC; charlescoverdale
+Packaged: 2026-12-02 19:54:00 UTC; charlescoverdale
 Author: Charles Coverdale [aut, cre]
 Maintainer: Charles Coverdale <charlesfcoverdale@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-08-02 09:40:02 UTC
+Date/Publication: 2026-12-02 21:00:08 UTC
